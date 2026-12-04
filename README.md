@@ -157,6 +157,13 @@ It posts a comment-only review; it does not approve or block a pull request.
 Creating a branch without opening a pull request does not start a review. The
 first review runs when the pull request is opened.
 
+The GitHub Agentic Workflow in
+`.github/workflows/store-operations-documentation-audit.md` uses the
+`store-operations-coordinator` agent to check the repository documentation
+against the code after each push to `main`. It creates an issue only when it
+finds verifiable documentation gaps; otherwise, the run records that no action
+is needed.
+
 Before the workflow can run, add an approved GitHub Copilot token as a repository
 Actions secret named `COPILOT_GITHUB_TOKEN` (Settings → Secrets and variables →
 Actions). Do not put the token in source control or share it in chat. To compile
@@ -168,7 +175,8 @@ gh aw compile store-operations-code-review --strict
 ```
 
 Commit the generated `.github/workflows/store-operations-code-review.lock.yml`
-along with its Markdown source.
+along with its Markdown source. Run `gh aw compile --strict` to compile and
+validate all agentic workflows, including the documentation audit.
 
 ## MySQL database
 
