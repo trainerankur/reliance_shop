@@ -1,0 +1,9 @@
+{
+  "mappings": {
+    "fsi-2019.xlsx": "customer_2019",
+    "fsi-2020.xlsx": "customer_2020",
+    "fsi-2021.xlsx": "customer_2021",
+    "fsi-2022-download.xlsx": "customer_2022",
+    "FSI-2023-DOWNLOAD.xlsx": "customer_2023"
+  }
+}

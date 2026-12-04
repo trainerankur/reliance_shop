@@ -1,0 +1,9 @@
+backend/.env
+backend/.venv/
+.pytest_cache/
+**/__pycache__/
+frontend/node_modules/
+.mcp.json
+input/*.xlsx
+database/setup.sql
+.env
